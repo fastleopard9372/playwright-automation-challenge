@@ -1,0 +1,20 @@
+{
+  "name": "automation-challenge-playwright",
+  "version": "1.0.0",
+  "description": "Senior-level Playwright automation solution for The Automation Challenge",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "start:headed": "HEADLESS=false node src/index.js",
+    "start:headless": "HEADLESS=true node src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "exceljs": "^3.4.0",
+    "playwright": "^1.55.0"
+  }
+}

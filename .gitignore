@@ -1,0 +1,16 @@
+node_modules/
+
+.env
+
+data/*.xlsx
+
+artifacts/
+challenge-result.png
+challenge-error.png
+
+playwright-report/
+test-results/
+
+.DS_Store
+.idea/
+.vscode/
